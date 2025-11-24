@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Globe Pac-Man</title>
+    <link rel="stylesheet" href="style.css?v=3">
+    <!-- Import Map for Three.js -->
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <div id="game-container"></div>
+    <div id="ui-layer">
+        <div id="score-board">
+            <div class="score-item player">
+                <span class="label">CAT:</span>
+                <span id="player-score" class="score">0</span>
+            </div>
+            <div class="score-item ai">
+                <span class="label">ALIEN:</span>
+                <span id="ai-score" class="score">0</span>
+            </div>
+        </div>
+        <div id="controls-hint">Use Arrow Keys to Move</div>
+        <div id="mobile-controls">
+            <button id="btn-up" class="control-btn">↑</button>
+            <div class="horizontal-controls">
+                <button id="btn-left" class="control-btn">←</button>
+                <button id="btn-down" class="control-btn">↓</button>
+                <button id="btn-right" class="control-btn">→</button>
+            </div>
+        </div>
+    </div>
+    <div id="game-over">
+        <h1>GAME OVER</h1>
+        <p>Final Score: <span id="final-score">0</span></p>
+        <button class="restart-btn" onclick="restartGame()">Play Again</button>
+    </div>
+    <script type="module" src="js/main.js?v=2"></script>
+</body>
+
+</html>

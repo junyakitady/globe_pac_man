@@ -1,0 +1,5 @@
+.gemini/
+.git/
+node_modules/
+Dockerfile
+.dockerignore
