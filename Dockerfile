@@ -1,4 +1,4 @@
-FROM google-22/nodejs22
+FROM node:22-alpine
 WORKDIR /app
 COPY . .
 RUN npm install -g serve
